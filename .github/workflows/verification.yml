@@ -1,0 +1,40 @@
+name: Living Genesis verification
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'relay/living-genesis-*']
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Check out exact public source
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git init --quiet .
+          git fetch --quiet --no-tags --depth=1 https://github.com/MichaelWave369/PhiVitaNova.git "$GITHUB_SHA"
+          git checkout --quiet --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git show -s --format='%H %s' HEAD
+      - name: Run local-first research tests
+        run: |
+          python3 --version
+          python3 -m unittest discover -s tests -v
+      - name: Run optional preregistered gates when present
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -f formal/run.sh; then bash formal/run.sh; fi
+          if test -f studio/package-lock.json; then
+            node --version
+            cd studio
+            npm ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+            npm run build
+            cd ..
+            python3 -m unittest discover -s tests -v
+          fi
