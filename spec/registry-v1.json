@@ -1,0 +1,105 @@
+{
+  "schema": "phivitanova.registry.v1",
+  "pillars": [
+    {
+      "id": "phi01",
+      "title": "Cellular regeneration and tissue repair",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi02",
+      "title": "Bioelectric signaling and morphogenesis",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi03",
+      "title": "Non-invasive physiological sensing",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi04",
+      "title": "Non-invasive neural interfaces",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi05",
+      "title": "Soft robotics and assistive cybernetics",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi06",
+      "title": "Photobiology and therapeutic energy research",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi07",
+      "title": "Biological feedback and adaptive control",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi08",
+      "title": "Computational physiology and digital twins",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    },
+    {
+      "id": "phi09",
+      "title": "Scientific integrity and ethical verification",
+      "limitations": "Synthetic research only. Not a clinical or physical control system."
+    }
+  ],
+  "rungs": [
+    {
+      "id": "R00",
+      "title": "Living Constitution"
+    },
+    {
+      "id": "R01",
+      "title": "Cellular Regeneration Observatory"
+    },
+    {
+      "id": "R02",
+      "title": "Bioelectric Morphogenesis Observatory"
+    },
+    {
+      "id": "R03",
+      "title": "Physiological Sensing Observatory"
+    },
+    {
+      "id": "R04",
+      "title": "Neural Interface Observatory"
+    },
+    {
+      "id": "R05",
+      "title": "Assistive Cybernetics Observatory"
+    },
+    {
+      "id": "R06",
+      "title": "Photobiology Observatory"
+    },
+    {
+      "id": "R07",
+      "title": "Adaptive Biological Feedback"
+    },
+    {
+      "id": "R08",
+      "title": "Computational Physiology and Digital Twins"
+    },
+    {
+      "id": "R09",
+      "title": "Ethical and Formal Verification"
+    },
+    {
+      "id": "R10",
+      "title": "Living Research Observatory"
+    }
+  ],
+  "experiments": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ]
+}

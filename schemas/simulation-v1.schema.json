@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:phivitanova:request:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "station",
+    "steps",
+    "seed",
+    "scale"
+  ],
+  "properties": {
+    "station": {
+      "enum": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08"
+      ]
+    },
+    "steps": {
+      "type": "integer",
+      "minimum": 8,
+      "maximum": 256
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "scale": {
+      "type": "number",
+      "minimum": 0.25,
+      "maximum": 2
+    }
+  }
+}
