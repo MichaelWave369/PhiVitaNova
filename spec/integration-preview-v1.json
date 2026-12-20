@@ -1,0 +1,106 @@
+{
+  "schema": "phivitanova.integration-preview.v1",
+  "status": "preview_only",
+  "authority": "none",
+  "contracts": [
+    {
+      "target": "PhiGenesis",
+      "aspect": "formation",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "Altermath",
+      "aspect": "representation",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiField",
+      "aspect": "field",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiLemma",
+      "aspect": "verification",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiVital369",
+      "aspect": "physiology",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiInfinitum",
+      "aspect": "discovery",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiLibertas",
+      "aspect": "provenance",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiMadaPrime",
+      "aspect": "coordination",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "SuperPhiVessel",
+      "aspect": "visualization",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiStream",
+      "aspect": "exchange",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    },
+    {
+      "target": "PhiEquivalence",
+      "aspect": "comparison",
+      "classification": "synthetic_research_only",
+      "data": "phivitanova.receipt.v1",
+      "mode": "local_preview",
+      "external_dispatch": false,
+      "physical_authority": false
+    }
+  ]
+}

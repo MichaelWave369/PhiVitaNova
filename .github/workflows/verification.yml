@@ -25,6 +25,12 @@ jobs:
         run: |
           python3 --version
           python3 -m unittest discover -s tests -v
+      - name: Set up pinned Node for the studio
+        if: ${{ hashFiles('studio/package-lock.json') != '' }}
+        uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+        with:
+          node-version: 22.22.1
+          package-manager-cache: false
       - name: Run optional preregistered gates when present
         shell: bash
         run: |
@@ -34,6 +40,7 @@ jobs:
             node --version
             cd studio
             npm ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+            npm test
             npm run build
             cd ..
             python3 -m unittest discover -s tests -v
